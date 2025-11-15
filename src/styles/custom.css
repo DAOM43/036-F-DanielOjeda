@@ -1,0 +1,56 @@
+/* Tamaño del logo en la pantalla inicial */
+.home-logo {
+  width: 120px;
+}
+
+/* Tarjeta de producto */
+.product-card {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  object-fit: contain;
+  height: 160px;
+}
+
+/* Modal sencillo (fondo oscuro) */
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+/* Suavizar scroll al hacer click en el navbar */
+html {
+  scroll-behavior: smooth;
+}
+.page-section {
+  min-height: calc(100vh - 120px); /* alto mínimo: pantalla menos navbar+footer */
+  display: flex;
+  align-items: center;              /* centra verticalmente el contenido */
+}
+
+.page-section-top {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: flex-start;          /* contenido arriba pero con buen margen */
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Opcional: un poco más de ancho en pantallas grandes */
+@media (min-width: 1200px) {
+  .container-narrow {
+    max-width: 960px;
+  }
+}
